@@ -10,7 +10,7 @@
   <meta property="og:title" content="Discipline: Drop by Drop — prove it, don't just tick it">
   <meta property="og:description" content="Discipline is an iPhone app where what you’ve done has to be proven, not just checked off: an alarm that stops only after tasks, camera-counted workouts, phone-free focus, a food diary, habits, goals and achievements.">
   <meta property="og:type" content="website">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="alternate" hreflang="ru" href="ru/">
   <script>
     // First visit with a Russian browser → Russian version (manual choice is remembered).
@@ -22,7 +22,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=system-theme-1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,23 +40,258 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">iPhone app · Coming soon to the App Store</p>
+        <p class="eyebrow">Free iPhone app · Available on the App Store</p>
         <h1><span class="line strike">Tick the box.</span><span class="line">Prove it.</span></h1>
         <p class="lead">Discipline is an app where what you’ve done has to be proven, not just checked off. For people who don’t want to tick boxes — they want to actually do the thing. Drop by drop.</p>
         <div class="cta-row">
-          <!-- After release: replace href="#" with your App Store link -->
-          <a class="btn btn-primary" href="#" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.59-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>Coming soon on the App Store</a>
+          <a class="btn btn-primary" href="https://apps.apple.com/am/app/discipline-drop-by-drop/id6832683718"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.59-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>Download on the App Store</a>
           <a class="btn btn-ghost" href="privacy.html">Privacy</a>
         </div>
       </div>
-      <div class="phone" aria-hidden="true">
-        <div class="phone-screen">
-          <div class="ph-label">Alarm</div>
-          <div class="ph-time" data-clock>06:30</div>
-          <div class="ph-sub">Complete to turn off</div>
-          <div class="ph-tasks"><div class="ph-task done"><span class="ph-dot"></span><span>Solve 3 problems</span><span class="ph-count">3/3</span></div><div class="ph-task"><span class="ph-dot"></span><span>Memorize the tiles</span><span class="ph-count">2/5</span></div><div class="ph-task"><span class="ph-dot"></span><span>Scan the QR code</span><span class="ph-count"></span></div></div>
-          <div class="ph-progress"><i></i></div>
+      <div class="app-preview" id="app-preview" data-app-preview aria-label="Interactive Discipline app preview">
+        <div class="iphone">
+          <div class="iphone-screen">
+            <div class="ios-status"><span>9:41</span><span class="status-icons"><i class="signal-bars"></i><svg class="wifi-icon" viewBox="0 0 24 18" aria-hidden="true"><path d="M2 5.5c5.3-4.4 14.7-4.4 20 0M5.5 9c3.4-2.8 9.6-2.8 13 0M9 12.5c1.7-1.4 4.3-1.4 6 0"/><circle cx="12" cy="16" r="1.2"/></svg><b></b></span></div>
+            <div class="dynamic-island"></div>
+            <div class="app-stage" data-app-stage>
+              <article class="app-screen is-active" data-demo-screen="welcome">
+                <div class="welcome-content">
+                <div class="welcome-art">
+                  <svg viewBox="0 0 250 190" aria-hidden="true">
+                    <g class="welcome-stone">
+                      <g class="welcome-stone-facets" transform="translate(-8 -72) scale(.26)">
+                        <polygon points="255,480 350,395 470,360 620,370 745,440 640,490 450,470" fill="#60616a"/><polygon points="205,600 255,480 450,470 540,615 400,705 235,700" fill="#494a51"/><polygon points="450,470 640,490 540,615" fill="#393a42"/><polygon points="745,440 820,560 800,690 540,615 640,490" fill="#2c2d34"/><polygon points="800,690 690,790 520,822 540,615" fill="#1d1e25"/><polygon points="235,700 400,705 540,615 520,822 360,800" fill="#33343b"/>
+                        <g class="welcome-crater" aria-hidden="true"></g>
+                      </g>
+                    </g>
+                    <path class="welcome-drop" d="M125 12.4C127.8 17.3 133.2 20.7 133.2 30.6A8.2 8.2 0 0 1 116.8 30.6C116.8 20.7 122.2 17.3 125 12.4Z"/>
+                    <g class="welcome-splash" aria-hidden="true"></g>
+                  </svg>
+                </div>
+                <h2 class="app-wordmark">Discipline</h2>
+                <p class="app-welcome-title" data-i18n="welcomeTitle">Не галочки, а доказательства.</p>
+                <p class="app-welcome-copy" data-i18n="welcomeCopy">Будильник не выключится, пока не решишь задания. Повторения считает камера. Фокус сорвётся, если взять телефон. Здесь нельзя просто отметить, что сделал: придётся сделать.</p>
+                </div>
+                <div class="onboarding-dots"><i class="selected"></i><i></i><i></i></div>
+                <button class="app-primary app-next" type="button" data-demo-next data-i18n="next">Дальше</button>
+              </article>
+
+              <article class="app-screen" data-demo-screen="alarms" aria-hidden="true">
+                <div class="app-header"><h2 data-i18n="alarmsTitle">Будильники</h2><div class="app-header-actions"><button aria-label="Notes">▤</button><button aria-label="Add alarm">＋</button></div></div>
+                <div class="alarm-empty"><svg class="moon-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M43 8a24 24 0 1 0 13 39A25 25 0 0 1 43 8Z"/><path d="m48 13 1.5 4.5L54 19l-4.5 1.5L48 25l-1.5-4.5L42 19l4.5-1.5L48 13ZM17 18l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3Z"/></svg><h3 data-i18n="noAlarms">Нет будильников</h3><p data-i18n="goodMorning">Хорошее утро начинается с вечера</p><button class="app-primary" type="button" data-i18n="addAlarm">Добавить будильник</button></div>
+              </article>
+
+              <article class="app-screen" data-demo-screen="workouts" aria-hidden="true">
+                <div class="app-header"><h2>Workouts</h2></div>
+                <ul class="exercise-list">
+                  <li class="exercise-row" data-exercise="jumpSquats" data-phase-index="3">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>Jump squats</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Place the phone at waist height and step back about 3 meters: your whole body should be in the frame with room above, so you don&#x27;t jump out of it.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · Jump squats" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                  <li class="exercise-row" data-exercise="pushups" data-phase-index="0">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>Push-ups</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Put the phone on the floor to your side so your whole body fits in the frame, from head to feet.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · Push-ups" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                  <li class="exercise-row" data-exercise="pullups" data-phase-index="1">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>Pull-ups</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Put the phone 2–3 meters away so your hands on the bar and your shoulders are visible even at the very top. Any angle works: front, back or side.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · Pull-ups" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                  <li class="exercise-row" data-exercise="squats" data-phase-index="2">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>Squats</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Put the phone at waist height and step back 2–3 meters: your head, arms and legs should be in the frame.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · Squats" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                  <li class="exercise-row" data-exercise="splitSquatsLeft" data-phase-index="4">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>Bulgarian split squats (left)</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Set up a support (a chair, sofa or bench) and place the phone at waist height 2-3 meters to the side. Stand sideways to the camera: your hips, knees and feet should be visible.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · Bulgarian split squats (left)" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                  <li class="exercise-row" data-exercise="splitSquatsRight" data-phase-index="5">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>Bulgarian split squats (right)</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Set up a support (a chair, sofa or bench) and place the phone at waist height 2-3 meters to the side. Stand sideways to the camera: your hips, knees and feet should be visible.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · Bulgarian split squats (right)" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                  <li class="exercise-row" data-exercise="crunches" data-phase-index="6">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>Crunches</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Lie on your back side-on to the camera, knees bent, feet on the floor. Put the phone on the floor to your side 2–3 meters away: your shoulders, hips and knees should be visible.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · Crunches" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                  <li class="exercise-row" data-exercise="plank" data-phase-index="7">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>Plank</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Put the phone on the floor to your side 2–3 meters away and get into a plank side-on to the camera: your shoulders, hips and feet should be visible.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · Plank" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                  <li class="exercise-row" data-exercise="jumpingJacks" data-phase-index="8">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>Jumps</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Put the phone at waist height and step back 2–3 meters: your whole body should be in the frame, from shoulders to feet. You can face the camera or stand side-on.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · Jumps" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                  <li class="exercise-row" data-exercise="highKnees" data-phase-index="9">
+                    <details>
+                      <summary>
+                        <canvas class="exercise-figure" width="100" height="100" aria-hidden="true"></canvas>
+                        <span><strong>High knees</strong><small>Not done today yet</small></span>
+                        <span class="exercise-chevron" aria-hidden="true">›</span>
+                      </summary>
+                      <p class="exercise-guide">Place the phone at waist height and step back 2–3 meters. Face the camera: your shoulders, hips and both knees must be in the frame.</p>
+                    </details>
+                    <button class="exercise-star" type="button" aria-label="Favorite · High knees" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.9 6.5 1-4.7 4.6 1.1 6.5L12 17.7l-5.7 3.1 1.1-6.5-4.7-4.6 6.5-1Z"/></svg></button>
+                  </li>
+                </ul>
+              </article>
+
+              <article class="app-screen" data-demo-screen="food" aria-hidden="true">
+                <div class="food-diary">
+                  <div class="app-header food-header"><div><h2>Food</h2><small data-current-date></small></div><button type="button" class="simple-icon" data-food-action="goal" aria-label="My calorie goal"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#stand"/></svg></button></div>
+                  <div class="calorie-total"><strong>1,705</strong><span>kcal today</span></div>
+                  <progress class="goal-track" max="3240" value="1705" aria-label="Calories"></progress>
+                  <div class="goal-labels"><span>of 3,240 kcal · gain</span><span>1,535 kcal left</span></div>
+                  <div class="macro-cards">
+                    <div class="macro-card protein"><b>Protein</b><span>90 / 135 g</span><progress max="135" value="90" aria-label="Protein"></progress></div>
+                    <div class="macro-card fat"><b>Fat</b><span>57 / 90 g</span><progress max="90" value="57" aria-label="Fat"></progress></div>
+                    <div class="macro-card carbs"><b>Carbs</b><span>208 / 470 g</span><progress max="470" value="208" aria-label="Carbs"></progress></div>
+                  </div>
+                  <div class="food-actions">
+                    <button type="button" data-food-action="barcode">Barcode</button>
+                    <button type="button" data-food-action="search">Find product</button>
+                    <button type="button" data-food-action="label">Label</button>
+                    <button type="button" data-food-action="dish">Dish</button>
+                  </div>
+                  <button class="food-manual" type="button" data-food-action="manual">Enter manually</button>
+                  <button type="button" class="food-allergens" data-food-action="allergens"><span><small>My allergens</small><b>none selected</b></span><i class="phone-chevron"></i></button>
+                  <h3 class="food-today">Today</h3>
+                  <ul class="food-log">
+                    <li class="food-entry" data-protein="26" data-fat="16" data-carbs="53"><div><b>Chicken with vegetables</b><small>350 g · 19:15</small></div><span>460 kcal</span></li>
+                    <li class="food-entry" data-protein="14" data-fat="6" data-carbs="25"><div><b>Yogurt with berries</b><small>200 g · 16:00</small></div><span>210 kcal</span></li>
+                    <li class="food-entry" data-protein="33" data-fat="23" data-carbs="69"><div><b>Salmon with rice</b><small>390 g · 13:10</small></div><span>615 kcal</span></li>
+                    <li class="food-entry" data-protein="17" data-fat="12" data-carbs="61"><div><b>Oatmeal with banana</b><small>300 g · 08:30</small></div><span>420 kcal</span></li>
+                  </ul>
+                </div>
+                <div class="food-panel phone-panel" hidden></div>
+              </article>
+
+              <article class="app-screen" data-demo-screen="focus" aria-hidden="true">
+                <div class="focus-home">
+                  <div class="focus-drift" aria-hidden="true"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#timer"/></svg><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#hourglass"/></svg><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#book"/></svg><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#headphones"/></svg><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#stopwatch"/></svg><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#drop"/></svg></div>
+                  <div class="app-header"><h2>Focus</h2></div>
+                  <div class="focus-options">
+                    <button type="button" class="focus-card" data-focus-mode="timer"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#timer"/></svg><span><strong>Timer</strong><small>Countdown to the end of a session</small></span><i class="phone-chevron"></i></button>
+                    <button type="button" class="focus-card" data-focus-mode="stopwatch"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#stopwatch"/></svg><span><strong>Stopwatch</strong><small>No target: see how long you go</small></span><i class="phone-chevron"></i></button>
+                    <p class="focus-summary" data-i18n="focusToday">Today: 0 min of focus</p>
+                  </div>
+                </div>
+                <div class="focus-panel phone-panel" hidden></div>
+              </article>
+
+              <article class="app-screen" data-demo-screen="habits" aria-hidden="true">
+                <div class="app-header habits-header"><div><h2 data-i18n="habitsTitle">Habits</h2><small data-i18n="habitsProgress">Today: 0 of 4</small></div><div class="app-header-actions"><button aria-label="Reminders">♧</button><button aria-label="Add habit">＋</button></div></div>
+                <div class="habit-list"><div class="habit-row"><div><b data-i18n="drinkWater">Drink water</b><small data-i18n="waterProgress">0 of 4</small></div><span class="habit-count">0</span></div><div class="habit-row"><div><b data-i18n="focusThirty">Focus 30 minutes</b><small data-i18n="tapToStart">0 min · tap to start</small></div><span class="habit-count focus-count">◷</span></div><div class="habit-row"><div><b data-i18n="logFood">Log food</b><small data-i18n="foodEntries">4 entries today</small></div><span class="habit-count food-count">＋</span></div><div class="habit-row"><div><b data-i18n="fiftySquats">50 squats</b><small data-i18n="squatsProgress">0 of 50 · tap to start</small></div><span class="habit-count workout-count">↗</span></div></div>
+              </article>
+
+              <article class="app-screen" data-demo-screen="achievements" aria-hidden="true">
+                <div class="app-header"><div><h2>Achievements</h2><small>Last 7 days</small></div></div>
+                <div class="goal-prompt">
+                  <div><b>Goal · 150 reps</b><span>128 / 150</span></div>
+                  <progress max="150" value="128" aria-label="Rep goal"></progress>
+                </div>
+                <div class="goal-grid">
+                  <div class="goal-card alarm-goal" data-history="1 1 0 1 1 1" data-today="0">
+                    <div class="goal-card-title"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#alarm"/></svg><b>Alarm</b></div>
+                    <strong>5</strong><p>Wake-ups before 7:00</p>
+                    <div class="goal-week"></div>
+                  </div>
+                  <div class="goal-card workout-goal" data-history="32 0 40 0 0 56" data-today="0">
+                    <div class="goal-card-title"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#run"/></svg><b>Workouts</b></div>
+                    <strong>128</strong><p>Total reps</p>
+                    <div class="goal-week"></div>
+                  </div>
+                  <div class="goal-card focus-goal" data-history="25 40 0 25 15 45" data-today="0">
+                    <div class="goal-card-title"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#timer"/></svg><b>Focus</b></div>
+                    <strong>150</strong><p>Focus minutes</p>
+                    <div class="goal-week"></div>
+                  </div>
+                  <div class="goal-card food-goal" data-history="3 4 3 2 4 2" data-today="4">
+                    <div class="goal-card-title"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#food"/></svg><b>Food</b></div>
+                    <strong>22</strong><p>Food entries</p>
+                    <div class="goal-week"></div>
+                  </div>
+                  <div class="goal-card habit-goal" data-history="3 2 4 3 2 4" data-today="0">
+                    <div class="goal-card-title"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#checklist"/></svg><b>Habits</b></div>
+                    <strong>18</strong><p>Habits completed</p>
+                    <div class="goal-week"></div>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="app-tabs" role="tablist" aria-label="App sections">
+              <button class="is-selected" type="button" role="tab" aria-selected="true" data-demo-tab="alarms" aria-label="Alarm"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#alarm"/></svg></button>
+              <button type="button" role="tab" aria-selected="false" data-demo-tab="workouts" aria-label="Workouts"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#run"/></svg></button>
+              <button type="button" role="tab" aria-selected="false" data-demo-tab="food" aria-label="Food"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#food"/></svg></button>
+              <button type="button" role="tab" aria-selected="false" data-demo-tab="focus" aria-label="Focus"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#timer"/></svg></button>
+              <button type="button" role="tab" aria-selected="false" data-demo-tab="habits" aria-label="Habits"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#checklist"/></svg></button>
+              <button type="button" role="tab" aria-selected="false" data-demo-tab="achievements" aria-label="Achievements"><svg class="phone-symbol" aria-hidden="true" viewBox="0 0 24 24"><use href="assets/preview-icons.svg#rosette"/></svg></button>
+            </div>
+            <div class="home-indicator"></div>
+          </div>
         </div>
+        <span class="demo-hint" data-i18n="phoneHint">Свайпни, чтобы посмотреть приложение</span>
       </div>
     </div>
   </section>
@@ -127,6 +362,8 @@
     </div>
   </div>
 </footer>
-<script src="assets/main.js" defer></script>
+<script src="assets/workouts.js?v=1" defer></script>
+<script src="assets/preview-sections.js?v=3" defer></script>
+<script src="assets/main.js?v=system-theme-1" defer></script>
 </body>
 </html>
